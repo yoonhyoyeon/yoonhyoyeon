@@ -43,7 +43,7 @@
 <table>
 <tr><td>
 
-#### [`ONFLEA`](https://github.com/onflea) &nbsp;·&nbsp; 크리에이터 의류 리커머스 &nbsp;<img src="https://img.shields.io/badge/ON%20SERVICE-2EA043?style=flat-square" height="20" />
+#### [`ONFLEA`](https://github.com/onflea) &nbsp;·&nbsp; 크리에이터 의류 리커머스
 
 2인 팀, 개발 전담
 
@@ -63,7 +63,7 @@
 - **발송** — 공개 연락처 정규식 추출 → Claude로 운영자 본인 주소 판별 → 발송
 - **추적** — 메일 열람 · 클릭 추적, 발신자 본인 열람 제외용 Chrome 확장 개발
 
-**3. 자체 쇼핑몰** `private` · 미출시
+**3. 자체 쇼핑몰** `private`
 
 - **재고 선점** — 1점뿐인 상품에 동시 구매가 몰려도 DB 행 잠금으로 한 명만 선점, 7분 뒤 자동 만료
 - **카운트다운** — 서버 시각 기준으로 선점 남은 시간 계산, 기기 시계 오차 보정
